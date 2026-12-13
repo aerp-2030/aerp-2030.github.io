@@ -1,0 +1,9 @@
+{
+  "name": "herramientas-tesoreria-aerp-2030",
+  "private": true,
+  "description": "Cifrado y pruebas de la página pública de la tesorería",
+  "dependencies": {
+    "@fontsource/inter": "5.3.1",
+    "@fontsource/source-serif-4": "5.3.2"
+  }
+}
